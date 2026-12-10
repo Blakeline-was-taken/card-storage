@@ -505,6 +505,9 @@ Paralyzing,"The opposing card is treated as having no sigils or marks, and has 0
 Ancient Presence,"All non-side deck opposing cards are treated as having no sigils or marks.",T,,
 Spotlight,"All your cards target the opposing space when they attack.",T,,Surveillance Network
 Surveillance Network,"[Once per turn] Select an opposing space. All your cards will target that space when they attack this turn.",T,,
+Vigor,This card has 1 more power.,,Empowered
+Empowered,This card has 2 more power.,,Colossal
+Colossal,This card has 4 more power.,,
 Attack Conduit,Cards between this and another {tribe:Conduit}Conduit card have 1 more power.,T,,Power Conduit
 Power Conduit,Your {tribe:Conduit}Conduit cards and cards between have 1 more power.,T,,
 Overclock Conduit,"Cards between this and another {tribe:Conduit}Conduit card have 2 more power, but you take 2 damage when they perish.",T,,Hyperdrive Conduit
